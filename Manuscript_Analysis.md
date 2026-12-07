@@ -1,12 +1,11 @@
-SRP_ANALYSIS_PLAN_V4
+Analysis Code
 ================
 Keven Griffen
 2026-06-23
 
-# Statistical Analysis Plan: SRP Burn Severity Experiment
+# Statistical Analysis from Griffe et al., "Stop, drop, and roll out the biocrust sods: restorative fuel breaks could potentially disrupt the dryland grass-fire cycle"
 
-This is a living document designed to serve as a guide for planned
-statistical analysis of the **SRP Burn Severity Project.**
+This code represents the data analysis that was used for the published manuscript. 
 
 ## Data Overview
 
@@ -20,77 +19,7 @@ These data include the following:
     - **compare only on-sod (2 transects) and control (2 transects) for
       comparative analyses of treatments**
       - compare CT to a randomly selected control transect for that site
-2.  **Chlorophyll-a data** (Dec. 2023, Dec. 2024, Spring 2025)
-    - First collection of chlorophyll from SODS is Dec. 2024
-    - Dec. 2023 is controls and CT (Crust Transfer Transects) only
-      - thought behind this was that we weren’t sure how to sample from
-        sods without puncturing the weedcloth
-
-## Main Analysis Goals
-
-We want to understand three main questions:
-
-1.  How did our treatments (sod vs no sod) affect biocrust cover across
-    burn severity levels and over time?
-
-    - compare COVER
-    - compare CHLA
-
-2.  How did our treatments (sod vs no sod) affect annual invasive fuel
-    cover across burn severity levels and over time?
-
-3.  Did our sods lead to increased biocrust cover and/or decreased
-    invasive annual grass cover in the downslope crust transfer zone by
-    the final timepoint?
-
-    - compare COVER
-    - compare CHLA
-
-4.  What was the effect of reburning on affected sods and controls?
-
-    - 318/319 High severity burned again in Fall 2024 –\> Wood Fire
-    - 318/319 Medium severity (right across the road) did not
-    - Compare bsc cover, chlorophyll, and AG cover before and after
-
-## Analysis Outline
-
-1.  Data Exploration
-    - Follow the protocol from Zuur et al. (2010) for each data set
-2.  **Analysis goal \#1: Did sods increase biocrust cover?**:
-
-Use ordbeta family for beta regression in glmmTMB.
-
-Want to do BOTH total and late successional bsc.
-
-3.  **Analysis Goal \#2: Did sods suppress annual invasive grasses?**
-
-Use ordbeta family for beta regression in glmmTMB.
-
-4.  **Goals 1&2 – visualize with ordinations**
-
-Use NMDS or dbRDA to examine whole-community changes of the ground
-surface and vegetative communities. NMDS is my slight preference because
-I feel better about adding specific species vectors, but dbRDA offers an
-analysis of the impact of specific constraints, which I think is a good
-idea.
-
-5.  **Analysis Goal \#3: Did sod effects transfer to the CT?**
-    - randomly select one of the two transects on each sod and control
-      plot for comparison to the CT
-    - THEN:
-      - zero-augmented beta or hurdle model with “plot_type” as a
-        predictor.
-      - run an ANOVA on our selected model
-    - three sets of responses:
-      - AG percent cover
-      - LSBC percent cover
-      - chlorophyll data
-    - all CT analysis is just for Spring 2025
-6.  **Analysis Goal \#4: Analyze the Reburn**
-    - Model using a zero-aug beta or hurdle but curtail dataset to just
-      the two sites of interest
-      - predictors: treatment, reburned (Y/N), time since burn
-    - Look at AG, LSBC, Chlorophyll
+2.  **Chlorophyll-a data** (Dec. 2024, Spring 2025)
 
 # 00. Load Packages & Set Directories
 
