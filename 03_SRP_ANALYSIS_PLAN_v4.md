@@ -2437,10 +2437,6 @@ aov_tab_lsbc <- Anova(OB.5, type = 2)
     ##      arithmetic operators in their names;
     ##   the printed representation of the hypothesis will be omitted
 
-``` r
-write.csv(aov_tab_lsbc, "/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/anova_table_lsbc.csv")
-```
-
 Try to understand estimates in terms of probability or log odds:
 
 ``` r
@@ -2597,9 +2593,6 @@ raw_means_LSBC
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-9-1.png)<!-- -->
 
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/raw_means_LSBC.pdf", plot = raw_means_LSBC, height = 5, width = 6)
-```
 
 ## 06.b ANNGRASS Cover
 
@@ -3125,10 +3118,6 @@ aov_tab_ag <- Anova(vOB.7, type = 2)
     ##      arithmetic operators in their names;
     ##   the printed representation of the hypothesis will be omitted
 
-``` r
-write.csv(aov_tab_ag, "/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/anova_table_ag.csv")
-```
-
 Explore pairwise differences using Emmeans.
 
 ``` r
@@ -3320,10 +3309,6 @@ raw_means_ag
 ```
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-13-1.png)<!-- -->
-
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/raw_means_ag.pdf", plot = raw_means_ag, height = 5, width = 6)
-```
 
 ## 06.c Total BSC Model
 
@@ -3613,10 +3598,6 @@ aov_tab_aBSC <- Anova(tOB.2, type = 2)
     ## Warning in printHypothesis(L, rhs, names(b)): one or more coefficients in the hypothesis include
     ##      arithmetic operators in their names;
     ##   the printed representation of the hypothesis will be omitted
-
-``` r
-write.csv(aov_tab_aBSC, "/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/anova_table_aBSC.csv")
-```
 
 Explore pairwise differences using Emmeans.
 
@@ -4110,10 +4091,6 @@ raw_means_aBSC
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-16-1.png)<!-- -->
 
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/raw_means_aBSC.pdf", plot = raw_means_aBSC, height = 5, width = 6)
-```
-
 ## 06.d knit plots together
 
 ``` r
@@ -4132,10 +4109,6 @@ cover_grid
 ```
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-17-1.png)<!-- -->
-
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/cover_grid.pdf", plot = cover_grid, height = 8, width = 9)
-```
 
 # XX. Overall Summary Calculations
 
@@ -4342,10 +4315,6 @@ aov_tab_CT_lsbc <- Anova(CT.2, type = 2)
     ##      arithmetic operators in their names;
     ##   the printed representation of the hypothesis will be omitted
 
-``` r
-write.csv(aov_tab_CT_lsbc, "/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/anova_table_CTlsbc.csv")
-```
-
 Look at emmeans for model comparisons:
 
 ``` r
@@ -4491,10 +4460,6 @@ aov_tab_CT_ag <- Anova(CT.ag2, type = 2)
     ## Warning in printHypothesis(L, rhs, names(b)): one or more coefficients in the hypothesis include
     ##      arithmetic operators in their names;
     ##   the printed representation of the hypothesis will be omitted
-
-``` r
-write.csv(aov_tab_CT_ag, "/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/anova_table_CTag.csv")
-```
 
 Look at emmeans
 
@@ -4648,10 +4613,6 @@ ag_CT_plot
 ```
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-23-2.png)<!-- -->
-
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/ag_ct_plot.png", plot = ag_CT_plot, height = 4, width = 4, units = "in")
-```
 
 Okay, so while they are different…anngrass is actually slightly *higher*
 on CTs than on controls or sods.
@@ -4895,10 +4856,6 @@ aov_tab_CT_chla <- Anova(chla1, type = 2)
     ## Warning in printHypothesis(L, rhs, names(b)): one or more coefficients in the hypothesis include
     ##      arithmetic operators in their names;
     ##   the printed representation of the hypothesis will be omitted
-
-``` r
-write.csv(aov_tab_CT_chla, "/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/anova_table_CTchla.csv")
-```
 
 # 09. Reburn Effects
 
@@ -5854,10 +5811,6 @@ chla_reburn_plot
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-29-1.png)<!-- -->
 
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/chla_reburn.png", plot = chla_reburn_plot, width = 6, height = 4)
-```
-
     ## Warning: Removed 16 rows containing missing values or values outside the scale range
     ## (`geom_text()`).
 
@@ -6335,10 +6288,6 @@ lsbc_rb_post
 ```
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-31-1.png)<!-- -->
-
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/lsbc_rb.png", plot = lsbc_rb_post, height = 4.5, width = 6.5)
-```
 
 ## 09.C Veg Change
 
@@ -6884,10 +6833,6 @@ ag_rb_plot
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-34-1.png)<!-- -->
 
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/ag_rb_plot.pdf", plot = ag_rb_plot, width = 6.5, height = 6.5)
-```
-
 ## 09.d Knit all the reburn plots together
 
 ``` r
@@ -6941,8 +6886,5 @@ final_plot
 
 ![](03_SRP_ANALYSIS_PLAN_v4_files/figure-gfm/unnamed-chunk-35-2.png)<!-- -->
 
-``` r
-ggsave("/Users/kgriffen/Documents/GRAD_SCHOOL/Grad_School/Projects/SRP_Burn_Severity/Graphics/GitHub_Outputs/reburn_grid.pdf", plot = final_plot, width = 8.5, height = 8)
-```
 
 \`\`\`
